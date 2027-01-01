@@ -64,6 +64,7 @@ A curated list of awesome reinforcement courses, video lectures, books, library 
 3.	[Deep Mind Lab](https://github.com/deepmind/lab)
 4.	[RL-Library](http://library.rl-community.org/wiki/Main_Page)
 5.	[RL Lab](https://github.com/rll/rllab)
+6.	[BotsTest AI Lab](https://ai.botstest.com/) - Free browser-based 3D robotics & RL simulation workbench (74 MuJoCo robots, 41 tasks).
 
 ## Contributing
 Jika anda ingin berkontribusi dalam github ini, sangat disarankan untuk `Pull Request` namun dengan resource berbahasa indonesia.
